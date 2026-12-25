@@ -113,7 +113,9 @@ exports.timestamptz = {
     [
       '1000-01-01 00:00:00+00 BC',
       dateEquals(-999, 0, 1, 0, 0, 0, 0)
-    ]
+    ],
+    ['infinity', Infinity],
+    ['-infinity', -Infinity]
   ]
 }
 
@@ -138,7 +140,9 @@ exports.timestamp = {
           '-000999-01-01T00:00:00.000Z'
         )
       }
-    ]
+    ],
+    ['infinity', Infinity],
+    ['-infinity', -Infinity]
   ]
 }
 
